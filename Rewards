@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Reward Center | Verification Required</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; display: flex; align-items: center; justify-content: center; height: 100vh; color: #1c1e21; }
+        .card { background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); max-width: 450px; width: 90%; text-align: center; }
+        .header-icon { font-size: 50px; margin-bottom: 20px; }
+        h1 { font-size: 24px; font-weight: 700; margin-bottom: 15px; color: #050505; }
+        p { font-size: 16px; line-height: 1.5; color: #606770; margin-bottom: 30px; }
+        .cta-button { background-color: #1877f2; color: #ffffff; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 18px; display: block; transition: background 0.3s ease; }
+        .cta-button:hover { background-color: #166fe5; }
+        .footer-text { margin-top: 25px; font-size: 12px; color: #8d949e; text-transform: uppercase; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header-icon">🎁</div>
+        <h1>Exclusive Access Granted</h1>
+        <p>Congratulations! You have been selected for a special reward. Please click the button below to complete your secure verification and claim your offer.</p>
+        
+        <!-- REPLACE THE LINK BELOW WITH YOUR CPA LINK -->
+        <a href="https://singingfiles.com/show.php?l=0&u=2508649&id=72846" class="cta-button">CLAIM YOUR REWARD</a>
+        
+        <div class="footer-text">Secure Connection Verified</div>
+    </div>
+</body>
+</html>
